@@ -35,7 +35,7 @@
     "istanbul": "^1.1.0-alpha.1",
     "jsdom-wc": "^11.0.0-alpha-1",
     "mocha": "^3.2.0",
-    "rollup": "^0.41.4",
+    "rollup": "^4.70.1",
     "rollup-plugin-babel": "^2.7.1",
     "rollup-plugin-node-resolve": "^2.0.0",
     "rollup-plugin-replace": "^1.1.1",
